@@ -1,0 +1,37 @@
+# --- Logs & Debug ---
+logs/
+*.log
+*.log.gz
+debug.log
+
+# --- Server Data (Temporary/Auto-generated) ---
+cache/
+temp/
+tmp/
+.gradle/
+build/
+bin/
+
+# --- World Data ---
+world/
+world_nether/
+world_the_end/
+
+# --- Libraries & Downloads ---
+libraries/
+versions/
+.fabric/
+.forge/
+*.jar
+!server.jar
+# Track the main server jar if it's named 'server.jar'
+# But since mine is 'server (1).jar', I'll just ignore all jars for now
+# or explicitly track it if needed.
+
+# --- IDE / OS Specific ---
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
